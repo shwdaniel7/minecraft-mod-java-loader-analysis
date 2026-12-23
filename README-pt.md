@@ -48,7 +48,6 @@ comprometido e a amostra foi compartilhada com a comunidade de segurança para d
 │   ├── assets/images/             → screenshots do writeup
 │   ├── yara/DS-001_loader.yar     → exemplo de regra YARA (pós-investigação)
 │   └── index.md                   → o writeup completo
-├── Medium-DS-001.md               → draft condensado do Medium + guia de publicação
 ├── _assets/images/                → evidências originais (vault Obsidian)
 ├── DS-001 - Fake Minecraft Mod Loader.canvas
 ├── 00 - Overview.md … 08 - Lessons Learned.md   → dossiê da investigação
